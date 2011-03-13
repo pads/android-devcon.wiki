@@ -10,7 +10,7 @@ Services can be shared amongst applications or kept private to a single applicat
 
 =Example Code=
 
-Checkout the Services folder.
+Checkout the [https://github.com/pads/android-devcon/tree/master/Services Services] folder.
 
 =Further Reading=
 
