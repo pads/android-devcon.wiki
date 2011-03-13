@@ -1,5 +1,11 @@
 =Android Development @ DevCon4=
-Topics
+
+==Topics==
+
 * [[Application Lifecycle]]
 * [[Services]]
 * [[Notifications]]
+
+==Further Reading==
+
+* [http://developer.android.com/index.html Android Developers Home]
