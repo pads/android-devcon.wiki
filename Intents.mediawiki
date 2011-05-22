@@ -1,0 +1,11 @@
+=Background=
+
+
+
+=Example Code=
+
+Checkout the [https://github.com/pads/android-devcon/tree/master/Intents Intents] folder.
+
+=Further Reading=
+
+* [http://developer.android.com/guide/topics/intents/intents-filters.html Intents and Intent Filters]
