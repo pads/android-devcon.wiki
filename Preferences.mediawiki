@@ -1,0 +1,11 @@
+=Background=
+
+
+
+=Example Code=
+
+Checkout the [https://github.com/pads/android-devcon/tree/master/DevConPreferences Preferences] folder.
+
+=Further Reading=
+
+* [http://developer.android.com/guide/topics/data/data-storage.html#pref Shared Preferences]
