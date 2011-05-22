@@ -1,10 +1,19 @@
 =Android Development @ DevCon4=
 
+==Full Application Example==
+
+Tom D'Roza has written a simple tasks application that demonstrates many of the topics covered below, all in one place.
+* [https://github.com/pads/android-devcon/tree/master/MyTasks MyTasks]
+
 ==Topics==
 
+* [[Permissions]]
 * [[Activities]]
 * [[Services]]
+* [[Views]]
+* [[Menus]]
 * [[Notifications]]
+* [[Preferences]]
 
 ==Further Reading==
 
