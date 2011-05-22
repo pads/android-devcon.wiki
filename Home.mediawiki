@@ -9,6 +9,7 @@ Tom D'Roza has written a simple tasks application that demonstrates many of the 
 
 * [[Permissions]]
 * [[Activities]]
+* [[Intents]]
 * [[Services]]
 * [[Views and Layout]]
 * [[Menus]]
