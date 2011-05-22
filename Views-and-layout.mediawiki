@@ -1,0 +1,12 @@
+=Background=
+
+
+
+=Example Code=
+
+Checkout the [https://github.com/pads/android-devcon/tree/master/Views Views] folder.
+
+=Further Reading=
+
+* [http://developer.android.com/resources/tutorials/views/index.html Views]
+* [http://developer.android.com/guide/topics/ui/declaring-layout.html Layouts]
