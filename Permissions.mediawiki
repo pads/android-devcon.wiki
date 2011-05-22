@@ -1,0 +1,12 @@
+=Background=
+
+
+
+=Example Code=
+
+Checkout the [https://github.com/pads/android-devcon/tree/master/Permissions Permissions] folder.
+
+=Further Reading=
+
+* [http://developer.android.com/guide/topics/security/security.html Permissions and Security]
+* Example permissions page on the market: [https://market.android.com/details?id=com.google.android.apps.maps&feature=search_result Google Maps] (click on the permissions tab).
