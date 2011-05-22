@@ -10,7 +10,7 @@ Tom D'Roza has written a simple tasks application that demonstrates many of the 
 * [[Permissions]]
 * [[Activities]]
 * [[Services]]
-* [[Views]]
+* [[Views and Layout]]
 * [[Menus]]
 * [[Notifications]]
 * [[Preferences]]
