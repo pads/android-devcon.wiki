@@ -2,10 +2,10 @@
 
 ==Topics==
 
-* [[Application Lifecycle]]
+* [[Activities]]
 * [[Services]]
 * [[Notifications]]
 
 ==Further Reading==
 
-* [http://developer.android.com/index.html Android Developers Home]
+* [http://developer.android.com/sdk/index.html Android SDK Docs]
