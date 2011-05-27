@@ -1,6 +1,9 @@
 =Background=
 
-
+* Layouts are defined in XML and loaded by an Activity.
+* Standard UI controls provided for forms, text, date/time, maps, web content
+* SDK provides a means of providing version of icon resources for different screen resolutions of different devices.
+* I18n built in via strings.xml
 
 =Example Code=
 
