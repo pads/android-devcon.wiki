@@ -1,7 +1,7 @@
 =Background=
 
-Permissions are a white list of features an application can perform on the phone.
-Users will be given a full explanation of what the application wishes to access when downloading from the market.
+* Permissions are a white list of features an application can perform on the phone.
+* Users will be given a full explanation of what the application wishes to access when downloading from the market.
 
 =Example Code=
 
