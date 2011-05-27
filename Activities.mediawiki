@@ -1,6 +1,7 @@
 =Background=
 
-
+* Application lifecycle states
+* Android is a "multitasking" OS, so the app may still be running when no longer in the foreground but the OS may end an app when short of resources. Lifecycle methods allow control over app being paused and resumed as well as created and destroyed.
 
 =Example Code=
 
